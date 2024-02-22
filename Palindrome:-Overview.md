@@ -63,3 +63,9 @@ If a palindrome is found, the count variable is incremented.
 6. Returning Result:
 
 * The final count of palindromes is returned.
+
+`string exampleString = "abbaabba";`
+`int palindromeCount = FindPalindrone(exampleString);`
+`// palindromeCount will be 5 for the palindromes: abba, bbaa, baab, abba, bbaa`
+
+
