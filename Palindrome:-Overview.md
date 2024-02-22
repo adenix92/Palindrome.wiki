@@ -94,4 +94,4 @@ Contributions to enhance or extend the functionality of this function are welcom
 * This function is released under the MIT License.
 
 ### Contact
-* For questions or concerns, please contact [Your Name] at [benardsamuel03@gmail.com].
+* For questions or concerns, please contact Oluwanisola at benardsamuel03@gmail.com.
